@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+		<meta
+			name="description"
+			content="Palvelu etsii lähelläsi olevat lounaspaikat, sekä näyttää niiden päivittäisen
+    lounaslistan. Viikottaiset lounaslistat ovat myös käytettävissäsi"
+		/>
+
+    <title>Tehtävä: 04 - UI Layout - Flexbox </title>
+
+ <!---style link-->
+    <link rel="stylesheet" href="t4.css">
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    
+    
+
+    
+
+</head>
+
+<body>
+  
+   <!--header strat--> 
+   <header>
+    <div id="navbar"></div>
+    
+       <nav>
+			<ul>
+				<li><a href="" id="logo">Lounari.</a></li>
+				<li><a href="#ETUSIVU" class="etusivu">Etusivu</a></li>
+				<li><a href="#RUOKALISTAT" class="">Ruokalistat</a></li>
+				<li><a href="#INFO" class="">Yhteystiedot</a></li>
+			</ul>
+			<span class="header-links"></span>
+
+      <div class ="nav-right">
+        <i class="fa-solid fa-right-to-bracket"></i>
+        <div class="search-box">
+          <i class="fa-sharp fa-solid fa-magnifying-glass"></i>
+          <input type ="text" placeholder="Etsi nimellä..">
+          
+        </div>
+
+      </div>
+		</nav>
+         
+  </header>
+
+ 
+
+
+  <!--header end-->
+
+    <!--sisältö-->
+<main>
+    <section id ="spacer">
+      <div id="pizza-taustakuva">
+      <div class="hero-text">
+        <h1>Lounari.</h1>
+        <h2>Mitäs <span>tänään syötäisiin.</span></h2>
+        <p>
+          Tutustu Lounari-ravintolan sekä 
+          <br>lähialueiden ruokalistoihin
+          ja löydä oma suosikkisi.
+        </p>
+        <a href="#" class="cta-btn">Tutustu tästä </a>
+      </div>
+    
+    </div>
+
+
+<section class="menu-section">
+  <!-- Pizza SVG ikoni -->
+  <h3>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" class="icon"><!--!Font Awesome Free v7.0.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.--><path d="M96 160C96 142.3 110.3 128 128 128L512 128C529.7 128 544 142.3 544 160C544 177.7 529.7 192 512 192L128 192C110.3 192 96 177.7 96 160zM96 320C96 302.3 110.3 288 128 288L512 288C529.7 288 544 302.3 544 320C544 337.7 529.7 352 512 352L128 352C110.3 352 96 337.7 96 320zM544 480C544 497.7 529.7 512 512 512L128 512C110.3 512 96 497.7 96 480C96 462.3 110.3 448 128 448L512 448C529.7 448 544 462.3 544 480z"/></svg>
+  Ruokalistat</h3>
+  
+  <p>Tutki lähialueiden ruokalistoja</p>
+
+  <div class="menu-filters">
+    <button class="active"> salaatti</button>
+    <button> Liha</button>
+    <button> kana</button>
+    <button> Kala</button>
+    <button> kasvis</button>
+
+  </div>
+
+  </div>
+
+</section>
+
+<!--<button id="showdialog">näyttää  dialogia:</button>-->
+<dialog closedby="">
+
+    <p>Greetings, one and all</p>
+    
+    <form  class="FORM" action="">
+      <h3 class ="main_cl">Tervetuloa, kirjaudu sisään....</h3>
+      <fieldset>
+
+        <label for="yourName">Sukunimi, minimi 3 kirjainta:</label>
+        <input  
+          type="text"  
+          id= "yourName" 
+          name="yourName" 
+          placeholder="sukunimi" 
+          minlength="4" 
+          max="28"
+          required
+          /> 
+          
+
+
+
+        <label for="yourEmail">sähköposti osoite(@metropolia.fi):</label>
+        <input 
+          type="email" 
+          id="yourEmail"  
+          name="yourEmail"
+          pattern=".+@metropolia\.fi"
+          required
+          />
+
+
+        <label for="passWord">salasan:</label>
+        <input  
+          type="password" 
+          id="passWord"
+           name="passWord" 
+           pattern="^(?=.*[A-Z])(?=.*\d)[A-Za-z\d]{8,}$"
+           required/>
+        <br/>
+        <input type="submit" value="submit"/>
+      </fieldset>
+    </form>
+
+    <button>CLOSE</button>
+
+ </dialog>
+</section>
+
+
+
+
+<section class="about" id="about-info">
+  <div>
+  <img src="kuvat/pizzapala.png" alt="pizzapala" class="pizzapala"/>
+  
+    <img src="kuvat/myllypuro-terassi.webp" alt="myllypuro terassi" class="myllypuro-terassi-kuva"/>
+    <div class="about-text">
+      <h3 class="lisää_meistä">LISÄÄ MEISTÄ</h3>
+      <h2 class="black_cl bolder mb-10">Tämä on meidän tarinamme</h2>
+      <p class="p" >
+        Lounarin tuotevalikoima on omassa keittiössä valmistettu. Käytämme aina tuoreita raaka-aineita
+        ja otamme huomioon erityisruokavaliot. Valikoimamme vaihtelee sesonkien ja saatavuuden mukaan
+        päivittäin. Tavoitteenamme on Metropolian kampusuudistuksen myötä palvella tulevaisuudessa
+        yhdenvertaisesti kaikkia metropolilaisia.
+      </p>
+    </div>
+   </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+  <footer>
+    <p>Copyright, Meitsi</p>
+  </footer>
+
+
+
+
+<script src="dialog.js"></script> <!--ei saa laita tämä ylhällä muuten se ei toimi(aina ennen  </body> )-->
+ </body>
+</html>
